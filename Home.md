@@ -1,0 +1,1 @@
+![General lens view](https://github.com/Kurokesu/motorized_zoom_lens/blob/master/images/1.png)
