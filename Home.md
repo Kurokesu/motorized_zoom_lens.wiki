@@ -1,3 +1,5 @@
+![Control software GUI screenshot](https://github.com/Kurokesu/motorized_zoom_lens/blob/master/images/control_software_screenshot.png)
+
 ![General lens view](https://github.com/Kurokesu/motorized_zoom_lens/blob/master/images/1.png)
 
 * Focal length: 2.8-12mm
